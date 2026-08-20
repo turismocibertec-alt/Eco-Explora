@@ -1,0 +1,655 @@
+.blog-principal {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 10px 40px;
+  background-color: whitesmoke;
+}
+
+/* BANNER */
+.blog-banner {
+  width: calc(100% + 20px);
+  height: auto;
+  overflow: hidden;
+  margin-left: -10px;
+  margin-bottom: 25px;
+}
+
+.blog-banner img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.blog-main {
+  display: flex;
+  gap: 25px;
+  align-items: stretch;
+  width: 100%;
+}
+
+/* COLUMNA IZQUIERDA */
+.blog-informacion {
+  width: calc((100% - 25px) / 2);
+  flex-shrink: 0;
+  border: 2px solid #a6a6a6;
+  border-radius: 8px;
+  padding: 20px;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+}
+
+/* CARRUSEL */
+.blog-carrusel {
+  position: relative;
+  width: 100%;
+}
+
+/* IMAGEN DE FESTIVIDADES */
+.blog-img-festividades {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+/* FLECHAS DEL CARRUSEL */
+.blog-flecha {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* FLECHA IZQUIERDA */
+.blog-flecha-izquierda {
+  left: 10px;
+}
+
+/* FLECHA DERECHA */
+.blog-flecha-derecha {
+  right: 10px;
+}
+
+/* EFECTO FLECHAS */
+.blog-flecha:hover {
+  background-color: #0c8340;
+}
+
+/*TEXTO FESTIVIDADES*/
+.blog-texto-festividades {
+  font-size: 13.5px;
+  line-height: 1.45;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+/*BOTÓN*/
+.blog-btn {
+  background-color: #0c8340;
+  border: none;
+
+  padding: 10px 18px;
+  border-radius: 8px;
+
+  cursor: pointer;
+  align-self: flex-start;
+  margin-bottom: 20px;
+}
+
+.blog-btn a {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/*VIDEO */
+.blog-video {
+  width: 100%;
+  height: 250px;
+
+  object-fit: cover;
+  border-radius: 8px;
+
+  margin-top: auto;
+}
+
+/*COLUMNA-DERECHA*/
+.blog-colDer {
+  width: calc((100% - 25px) / 2);
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-self: stretch;
+}
+
+/*NUEVOS DESTINOS*/
+.blog-seccion-lugares {
+  border: 2px solid #a6a6a6;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.blog-seccion-lugares h3 {
+  color: #0c8340;
+  font-size: 1.25rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.blog-nuevos-lugares {
+  display: flex;
+  gap: 15px;
+}
+
+/* CÍRCULOS DEL CARRUSEL */
+.blog-indicadores {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.blog-indicadores button {
+  width: 12px;
+  height: 12px;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: #a6a6a6;
+  cursor: pointer;
+  padding: 0;
+}
+
+.blog-indicadores button.blog-activo {
+  background-color: #0c8340;
+  transform: scale(1.25);
+}
+
+/*TARJETAS */
+.blog-tarjeta {
+  flex: 1;
+  min-width: 0;
+
+  border: 3px solid transparent;
+  border-radius: 20px;
+
+  background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(to right, #0097b2, #7ed957) border-box;
+
+  padding: 12px;
+
+  display: flex;
+  flex-direction: column;
+
+  align-items: center;
+  text-align: center;
+}
+
+/* IMAGEN DE TARJETAS */
+.blog-tarjeta img {
+  width: 100%;
+  height: 110px;
+
+  object-fit: cover;
+  border-radius: 15px;
+
+  margin-bottom: 10px;
+}
+
+/* INFORMACIÓN DE TARJETAS */
+.blog-info h4 {
+  font-size: 12.5px;
+  font-weight: bold;
+
+  margin-bottom: 6px;
+  color: #111;
+}
+
+.blog-info p {
+  font-size: 11px;
+  line-height: 1.35;
+  color: #555;
+}
+
+/*CONSEJOS*/
+.blog-consejos {
+  flex: 1;
+  border: 3px solid transparent;
+  border-radius: 20px;
+  background:
+    linear-gradient(white, white) padding-box,
+    linear-gradient(to right, #0097b2, #7ed957) border-box;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.blog-consejos h2 {
+  color: #0c8340;
+  font-size: 1.25rem;
+
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+/* CONTENIDO CONSEJOS */
+.blog-cons1 {
+  display: flex;
+  gap: 20px;
+
+  align-items: center;
+
+  width: 100%;
+  flex: 1;
+}
+
+/* IMAGEN CONSEJOS */
+.blog-cons1 img {
+  width: 42%;
+  height: 250px;
+
+  object-fit: cover;
+  border-radius: 12px;
+
+  flex-shrink: 0;
+}
+
+/* TEXTO CONSEJOS */
+.blog-cons1 p {
+  width: 48%;
+
+  font-size: 12.5px;
+  line-height: 1.4;
+
+  color: #333;
+  margin: 0;
+}
+
+/*FLECHA CONSEJOS*/
+.blog-flecha-siguiente {
+  width: 40px;
+  height: 40px;
+
+  flex-shrink: 0;
+
+  border: none;
+  border-radius: 50%;
+
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+
+  font-size: 18px;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* EFECTO */
+.blog-flecha-siguiente:hover {
+  background-color: #0c8340;
+}
+
+@media (max-width: 900px) {
+
+  .blog-main {
+    flex-direction: column;
+  }
+
+  .blog-informacion,
+  .blog-colDer {
+    width: 100%;
+  }
+
+  .blog-nuevos-lugares {
+    flex-direction: column;
+  }
+
+  .blog-cons1 {
+    flex-direction: column;
+  }
+
+  .blog-cons1 img {
+    width: 100%;
+    height: 250px;
+  }
+
+  .blog-cons1 p {
+    width: 100%;
+  }
+
+  .blog-flecha-siguiente {
+    margin-top: 5px;
+  }
+}
+
+@media (max-width: 600px) {
+
+  .blog-principal {
+    padding: 0 10px 20px;
+  }
+
+  /* BANNER */
+
+  .blog-banner {
+    height: 300px;
+  }
+
+  /* CONTENEDORES */
+  .blog-informacion,
+  .blog-seccion-lugares,
+  .blog-consejos {
+    padding: 15px;
+  }
+
+  /* IMAGEN FESTIVIDADES */
+  .blog-img-festividades {
+    width: 100%;
+    height: 250px;
+  }
+
+  /* TEXTO FESTIVIDADES */
+  .blog-texto-festividades {
+    font-size: 13px;
+  }
+
+  /* FLECHAS FESTIVIDADES */
+  .blog-flecha {
+    width: 35px;
+    height: 35px;
+    font-size: 18px;
+  }
+
+  /* VIDEO */
+  .blog-video {
+    height: 250px;
+  }
+
+  /* DESTINOS */
+  .blog-nuevos-lugares {
+    gap: 15px;
+  }
+
+  .blog-tarjeta {
+    width: 100%;
+  }
+
+  .blog-tarjeta img {
+    height: 150px;
+  }
+
+  /* CÍRCULOS */
+  .blog-indicadores {
+    margin-top: 15px;
+  }
+
+  /* CONSEJOS */
+  .blog-cons1 {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .blog-cons1 img {
+    width: 100%;
+    height: 250px;
+  }
+
+  .blog-cons1 p {
+    width: 100%;
+    font-size: 13px;
+  }
+
+
+  /* FLECHA CONSEJOS */
+  .blog-flecha-siguiente {
+    width: 35px;
+    height: 35px;
+    font-size: 16px;
+    margin-top: 5px;
+  }
+}
+
+.btn-volver {
+  color: white;
+  background-color: #156dae;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  padding: 10px 18px;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.btn-volver:hover {
+  background-color: #0c8340;
+}
+
+.blog-departamentos {
+  background-color: white;
+  padding: 10px;
+  border-radius: 20px;
+  margin-top: 30px;
+}
+
+.blog-departamentos > h3 {
+  color: #245C63;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 28px;
+}
+
+.blog-departamento button { 
+  color: white; 
+  background-color: #156dae; 
+  border: 3px solid #156dae; 
+  border-radius: 10px; 
+  font-size: 15px; 
+  padding: 5px; 
+  margin: 20px 5px 5px; 
+  cursor: pointer; 
+}
+
+/* CONTENEDOR GENERAL */
+
+.blog-departamento__peru {
+  padding: 20px;
+  margin: 50px 40px;
+  background-color: #f2f2f2;
+  border-radius: 20px;
+  box-sizing: border-box;
+}
+
+/* INFORMACIÓN DEL DEPARTAMENTO */
+
+.blog-informacion__peru {
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 15px;
+  box-sizing: border-box;
+}
+
+.blog-informacion__peru > h1 {
+  width: 100%;
+  margin: 0 0 10px;
+  color: #156dae;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 50px;
+  text-align: center;
+}
+
+.blog-texto-departamento {
+  width: calc(50% - 15px);
+  box-sizing: border-box;
+}
+
+.blog-texto-departamento p {
+  margin: 0 0 15px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 16px;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+.blog-informacion__peru > img {
+  width: calc(50% - 15px);
+  height: auto;
+  object-fit: cover;
+  border-radius: 15px;
+  align-self: stretch;
+}
+
+/* CULTURA Y LEYENDA */
+
+.blog-cultura-leyenda {
+  width: 100%;
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+  box-sizing: border-box;
+}
+
+.blog-cultura-leyenda__card {
+  flex: 1;
+  width: 50%;
+  padding: 20px;
+  box-sizing: border-box;
+  background-color: white;
+  border-radius: 15px;
+}
+
+.blog-cultura-leyenda__card h2 {
+  margin: 0 0 15px;
+  color: #156dae;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 30px;
+}
+
+.blog-cultura-leyenda__card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.blog-cultura-leyenda__texto {
+  width: 100%;
+}
+
+.blog-cultura-leyenda__texto p {
+  margin: 0 0 12px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* GASTRONOMÍA */
+
+.blog-informacion__gastronomia {
+  width: 100%;
+  background-color: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin: 25px 0 0;
+  box-sizing: border-box;
+}
+
+.blog-informacion__gastronomia > h2 {
+  color: #156dae;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 30px;
+  margin: 0 0 25px;
+}
+
+.blog-gastronomia {
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  gap: 30px;
+}
+
+.blog-gastronomia > img {
+  width: 50%;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.blog-gastronomia > div {
+  width: 50%;
+}
+
+.blog-gastronomia p {
+  margin: 0 0 12px;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 700px) {
+
+  .blog-departamento__peru {
+    margin: 20px;
+  }
+
+  .blog-cultura-leyenda {
+    flex-direction: column;
+  }
+
+  .blog-cultura-leyenda__card {
+    width: 100%;
+  }
+
+  .blog-informacion__peru {
+    flex-direction: column;
+  }
+
+  .blog-texto-departamento,
+  .blog-informacion__peru > img {
+    width: 100%;
+  }
+
+  .blog-gastronomia {
+    flex-direction: column;
+  }
+
+  .blog-gastronomia > img,
+  .blog-gastronomia > div {
+    width: 100%;
+  }
+
+  .blog-informacion__gastronomia {
+    margin: 25px 0 0;
+  }
+}
