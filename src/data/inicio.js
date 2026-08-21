@@ -115,13 +115,13 @@ export const estrategias = [
 ]
 
 //Carrusel
-import paisaje1 from "../img/inicio-paisaje1.png"
-import paisaje2 from "../img/inicio-paisaje2.png"
-import paisaje3 from "../img/inicio-paisaje3.png"
-import paisaje4 from "../img/inicio-paisaje4.png"
-import paisaje5 from "../img/inicio-paisaje5.png"
-import paisaje6 from "../img/inicio-paisaje6.png"
-import paisaje7 from "../img/inicio-paisaje7.png"
+import paisaje1 from "../img/Inicio-paisaje1.png"
+import paisaje2 from "../img/Inicio-paisaje2.png"
+import paisaje3 from "../img/Inicio-paisaje3.png"
+import paisaje4 from "../img/Inicio-paisaje4.png"
+import paisaje5 from "../img/Inicio-paisaje5.png"
+import paisaje6 from "../img/Inicio-paisaje6.png"
+import paisaje7 from "../img/Inicio-paisaje7.png"
 
 export const paisajes = [
   paisaje1,
